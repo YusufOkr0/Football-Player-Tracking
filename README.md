@@ -298,3 +298,11 @@ Hayır. Sunucu yalnız kendi bilgisayarında (<code>127.0.0.1</code>) çalışı
 - Saha modeli: [No Bells Just Whistles](https://github.com/mguti97/No-Bells-Just-Whistles) (Gutiérrez-Pérez ve Agudo, CVPR 2024). `third_party/nbjw` altındaki kod [GPL-2.0](third_party/nbjw/LICENSE) lisanslıdır.
 - Eğitim verisi: Roboflow "football-players-detection" v20 ve [SoccerNet Game State Reconstruction](https://github.com/SoccerNet/sn-gamestate).
 - Tespit ve takip: [Ultralytics](https://github.com/ultralytics/ultralytics). Yardımcı araçlar: [supervision](https://github.com/roboflow/supervision).
+
+## Lisans
+
+Bu projenin kendi kodu [MIT](LICENSE) lisanslıdır. Şu parçalar MIT kapsamında değildir ve kendi koşullarına tabidir:
+
+- `third_party/nbjw`: [GPL-2.0](third_party/nbjw/LICENSE).
+- Ultralytics (kurulumda indirilir): AGPL-3.0 veya ticari lisans. Uygulamayı bütün olarak dağıtacak ya da servis olarak sunacaksan bu koşulları da karşılaman gerekir.
+- `datasets/` içindeki görüntüler ve README ile demodaki maç görüntüleri: hakları kendi sahiplerindedir.

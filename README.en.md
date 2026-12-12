@@ -300,3 +300,11 @@ No. The server runs only on your own computer (<code>127.0.0.1</code>), and vide
 - Pitch model: [No Bells Just Whistles](https://github.com/mguti97/No-Bells-Just-Whistles) (Gutiérrez-Pérez and Agudo, CVPR 2024). The code in `third_party/nbjw` is licensed under [GPL-2.0](third_party/nbjw/LICENSE).
 - Training data: Roboflow "football-players-detection" v20 and [SoccerNet Game State Reconstruction](https://github.com/SoccerNet/sn-gamestate).
 - Detection and tracking: [Ultralytics](https://github.com/ultralytics/ultralytics). Utilities: [supervision](https://github.com/roboflow/supervision).
+
+## License
+
+This project's own code is licensed under [MIT](LICENSE). The following parts are not covered by it and keep their own terms:
+
+- `third_party/nbjw`: [GPL-2.0](third_party/nbjw/LICENSE).
+- Ultralytics (downloaded during setup): AGPL-3.0 or a commercial license. If you distribute the app as a whole or offer it as a service, you need to meet those terms as well.
+- Images in `datasets/` and the match footage in the READMEs and demo: rights remain with their owners.
