@@ -6,6 +6,8 @@
 
 <div align="center">
 
+**Türkçe** &nbsp;·&nbsp; [English](README.en.md)
+
 [![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](#hızlı-başlangıç)
 [![YOLOv8x](https://img.shields.io/badge/YOLOv8x-SoccerNet%20ince%20ayarı-0B23A9?style=for-the-badge)](#oyuncu-modeli)
 [![FastAPI](https://img.shields.io/badge/FastAPI-yerel%20uygulama-009688?style=for-the-badge&logo=fastapi&logoColor=white)](#hızlı-başlangıç)
