@@ -1,0 +1,284 @@
+{
+  "v1": {
+    "roboflow_valid": {
+      "genel": {
+        "mAP50": 0.8082,
+        "mAP50_95": 0.4533
+      },
+      "sinif": {
+        "ball": {
+          "precision": 0.8105,
+          "recall": 0.4667,
+          "mAP50": 0.4843,
+          "mAP50_95": 0.1605
+        },
+        "goalkeeper": {
+          "precision": 0.909,
+          "recall": 0.7687,
+          "mAP50": 0.9104,
+          "mAP50_95": 0.5305
+        },
+        "player": {
+          "precision": 0.9546,
+          "recall": 0.9671,
+          "mAP50": 0.969,
+          "mAP50_95": 0.6621
+        },
+        "referee": {
+          "precision": 0.8613,
+          "recall": 0.7963,
+          "mAP50": 0.8689,
+          "mAP50_95": 0.4599
+        }
+      }
+    },
+    "roboflow_test": {
+      "genel": {
+        "mAP50": 0.8415,
+        "mAP50_95": 0.4968
+      },
+      "sinif": {
+        "ball": {
+          "precision": 0.8653,
+          "recall": 0.5833,
+          "mAP50": 0.5973,
+          "mAP50_95": 0.2258
+        },
+        "goalkeeper": {
+          "precision": 0.9274,
+          "recall": 0.6727,
+          "mAP50": 0.8701,
+          "mAP50_95": 0.5635
+        },
+        "player": {
+          "precision": 0.9249,
+          "recall": 0.9639,
+          "mAP50": 0.9744,
+          "mAP50_95": 0.6741
+        },
+        "referee": {
+          "precision": 0.8711,
+          "recall": 0.875,
+          "mAP50": 0.9244,
+          "mAP50_95": 0.5237
+        }
+      }
+    },
+    "soccernet_test": {
+      "genel": {
+        "mAP50": 0.3127,
+        "mAP50_95": 0.1364
+      },
+      "sinif": {
+        "ball": {
+          "precision": 0.2752,
+          "recall": 0.2135,
+          "mAP50": 0.1267,
+          "mAP50_95": 0.0315
+        },
+        "goalkeeper": {
+          "precision": 0.6947,
+          "recall": 0.1186,
+          "mAP50": 0.1516,
+          "mAP50_95": 0.0565
+        },
+        "player": {
+          "precision": 0.6242,
+          "recall": 0.7525,
+          "mAP50": 0.686,
+          "mAP50_95": 0.3463
+        },
+        "referee": {
+          "precision": 0.7251,
+          "recall": 0.2205,
+          "mAP50": 0.2865,
+          "mAP50_95": 0.1114
+        }
+      }
+    }
+  },
+  "v2": {
+    "roboflow_valid": {
+      "genel": {
+        "mAP50": 0.7767,
+        "mAP50_95": 0.4792
+      },
+      "sinif": {
+        "ball": {
+          "precision": 0.8823,
+          "recall": 0.4,
+          "mAP50": 0.4318,
+          "mAP50_95": 0.1114
+        },
+        "goalkeeper": {
+          "precision": 0.7117,
+          "recall": 0.8863,
+          "mAP50": 0.8262,
+          "mAP50_95": 0.5649
+        },
+        "player": {
+          "precision": 0.969,
+          "recall": 0.9568,
+          "mAP50": 0.979,
+          "mAP50_95": 0.6903
+        },
+        "referee": {
+          "precision": 0.7428,
+          "recall": 0.8393,
+          "mAP50": 0.8696,
+          "mAP50_95": 0.5504
+        }
+      }
+    },
+    "roboflow_test": {
+      "genel": {
+        "mAP50": 0.8072,
+        "mAP50_95": 0.5052
+      },
+      "sinif": {
+        "ball": {
+          "precision": 0.8295,
+          "recall": 0.406,
+          "mAP50": 0.4433,
+          "mAP50_95": 0.0988
+        },
+        "goalkeeper": {
+          "precision": 0.6782,
+          "recall": 0.8947,
+          "mAP50": 0.8607,
+          "mAP50_95": 0.5982
+        },
+        "player": {
+          "precision": 0.9547,
+          "recall": 0.9707,
+          "mAP50": 0.9816,
+          "mAP50_95": 0.6925
+        },
+        "referee": {
+          "precision": 0.799,
+          "recall": 0.9643,
+          "mAP50": 0.9433,
+          "mAP50_95": 0.6311
+        }
+      }
+    },
+    "soccernet_test": {
+      "genel": {
+        "mAP50": 0.7014,
+        "mAP50_95": 0.3913
+      },
+      "sinif": {
+        "ball": {
+          "precision": 0.5876,
+          "recall": 0.2604,
+          "mAP50": 0.2435,
+          "mAP50_95": 0.0791
+        },
+        "goalkeeper": {
+          "precision": 0.7092,
+          "recall": 0.6675,
+          "mAP50": 0.6949,
+          "mAP50_95": 0.3926
+        },
+        "player": {
+          "precision": 0.9251,
+          "recall": 0.9097,
+          "mAP50": 0.9451,
+          "mAP50_95": 0.5675
+        },
+        "referee": {
+          "precision": 0.858,
+          "recall": 0.9076,
+          "mAP50": 0.9221,
+          "mAP50_95": 0.5261
+        }
+      }
+    }
+  },
+  "bilgi": {
+    "run": "player_v2",
+    "base": "player_v1.pt",
+    "profil": {
+      "ad": "küçük (T4/V100)",
+      "secim": 3,
+      "epochs": 20
+    },
+    "imgsz": 1280,
+    "veri": {
+      "ozet": {
+        "train": {
+          "goruntu": 4275,
+          "kutu": {
+            "player": 60542,
+            "referee": 6159,
+            "ball": 4099,
+            "goalkeeper": 2410
+          }
+        },
+        "valid": {
+          "goruntu": 4350,
+          "kutu": {
+            "player": 62007,
+            "referee": 6194,
+            "ball": 4092,
+            "goalkeeper": 2602
+          }
+        },
+        "test": {
+          "goruntu": 735,
+          "kutu": {
+            "player": 9342,
+            "referee": 898,
+            "goalkeeper": 388,
+            "ball": 684
+          }
+        }
+      },
+      "ayrinti": {
+        "train": {
+          "klip": 57,
+          "goruntu": 4275,
+          "kutu": {
+            "player": 60542,
+            "referee": 6159,
+            "ball": 4099,
+            "goalkeeper": 2410
+          },
+          "atlanan": {
+            "other": 145
+          }
+        },
+        "valid": {
+          "klip": 58,
+          "goruntu": 4350,
+          "kutu": {
+            "player": 62007,
+            "referee": 6194,
+            "ball": 4092,
+            "goalkeeper": 2602
+          },
+          "atlanan": {
+            "other": 40
+          }
+        },
+        "test": {
+          "klip": 49,
+          "goruntu": 735,
+          "kutu": {
+            "player": 9342,
+            "referee": 898,
+            "goalkeeper": 388,
+            "ball": 684
+          },
+          "atlanan": {
+            "other": 25
+          }
+        }
+      },
+      "top_etiketi": "soccernet",
+      "train_stride": 10,
+      "val_stride": 50,
+      "genislik": 1280
+    }
+  }
+}

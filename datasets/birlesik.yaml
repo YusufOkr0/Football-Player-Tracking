@@ -1,0 +1,7 @@
+# training/train_player.py hazirla tarafından üretildi
+train:
+  - C:/Users/serha/Desktop/Projects/Football_Player_Tracking_v_4/datasets/roboflow_v20/train/images
+val: C:/Users/serha/Desktop/Projects/Football_Player_Tracking_v_4/datasets/roboflow_v20/valid/images
+test: C:/Users/serha/Desktop/Projects/Football_Player_Tracking_v_4/datasets/roboflow_v20/test/images
+nc: 4
+names: ['ball', 'goalkeeper', 'player', 'referee']

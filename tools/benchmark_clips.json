@@ -1,0 +1,13 @@
+{
+  "_aciklama": "Faz 0 sabit test klipleri. Değiştirirsen eski raporlarla karşılaştırma anlamını yitirir.",
+  "clips": [
+    {"name": "mac1_tribun", "video": "Mac-Videoları/Mac1.mp4", "start": 10, "duration": 20,
+     "not": "Geniş tribün görünüyor; kırmızı - beyaz formalar"},
+    {"name": "mac5_benzer_renk", "video": "Mac-Videoları/Mac5.mp4", "start": 10, "duration": 20,
+     "not": "Açık mavi - koyu mavi; takım ayrımı için zor durum"},
+    {"name": "mac7_beyaz_sari", "video": "Mac-Videoları/Mac7.mp4", "start": 10, "duration": 20,
+     "not": "Beyaz - sarı/siyah; beyaz krampon/top karışması"},
+    {"name": "mac11_dik_aci", "video": "Mac-Videoları/Mac11.mp4", "start": 10, "duration": 20,
+     "not": "30 fps, dik kamera açısı, lacivert - beyaz"}
+  ]
+}

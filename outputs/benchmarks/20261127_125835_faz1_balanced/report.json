@@ -1,0 +1,483 @@
+{
+  "etiket": "faz1",
+  "mod": "balanced",
+  "tarih": "20261127_125835",
+  "klipler": {
+    "mac1_tribun": {
+      "kareler": 400,
+      "fps": 20.0,
+      "kalibre_orani": 0.875,
+      "kalibrasyon_sicrama_orani": 0.0274,
+      "tespit": {
+        "kare_basina_kisi": 19.78,
+        "kare_basina_sinif": {
+          "player": 19.0,
+          "referee": 0.79
+        },
+        "ham_model_sinif_toplam": {
+          "ball": 201,
+          "goalkeeper": 2,
+          "player": 7750,
+          "referee": 297
+        },
+        "saha_disi_kisi_orani": 0.0577,
+        "kare_basina_saha_disi_kisi": 1.13,
+        "kare_basina_saha_disi_oyuncu": 1.09,
+        "saha_disi_sinif_toplam": {
+          "player": 383,
+          "referee": 11
+        }
+      },
+      "takip": {
+        "benzersiz_id": 27,
+        "dakika_basina_yeni_id": 15.0,
+        "parcalanma_indeksi": 1.36,
+        "ortalama_iz_suresi_sn": 14.65,
+        "medyan_iz_suresi_sn": 15.9,
+        "kisa_iz_orani_1sn_alti": 0.0
+      },
+      "sinif_kararliligi": {
+        "sinif_titreme_orani": 0.0,
+        "karisik_sinifli_iz_orani": 0.0
+      },
+      "takim": {
+        "denge_min_bolu_max": 0.9014,
+        "takim0": 3602,
+        "takim1": 3996,
+        "bilinmeyen_orani": 0.0,
+        "takim_degisim_orani": 0.0
+      },
+      "top": {
+        "gorunme_orani": 0.855,
+        "coklu_aday_orani": 0.0,
+        "ayak_bolgesinde_orani": 0.1696,
+        "saha_disi_orani": 0.0365,
+        "fiziksel_olmayan_sicrama_orani": 0.4393,
+        "piksel_sicrama_orani": 0.1775
+      },
+      "ornek_kareler": {
+        "kalibrasyon_sicramasi": [
+          136,
+          178,
+          179,
+          249,
+          275,
+          284,
+          360,
+          361,
+          386
+        ],
+        "top_ayakta": [
+          280,
+          281,
+          282,
+          284,
+          285,
+          286,
+          287,
+          338,
+          358,
+          382
+        ],
+        "saha_disi_kisi": [
+          226,
+          228,
+          229,
+          230,
+          231,
+          232,
+          243,
+          247,
+          248,
+          249
+        ],
+        "saha_disi_top": [
+          128,
+          132,
+          133,
+          134,
+          135,
+          190,
+          191,
+          212,
+          360,
+          361
+        ],
+        "top_sicramasi": [
+          126,
+          129,
+          136,
+          360,
+          361,
+          362,
+          363,
+          364,
+          365,
+          386
+        ]
+      },
+      "sure_sn": 82.3,
+      "video_saniyesi_basina_sn": 4.11,
+      "cihaz": "0"
+    },
+    "mac5_benzer_renk": {
+      "kareler": 400,
+      "fps": 20.0,
+      "kalibre_orani": 0.895,
+      "kalibrasyon_sicrama_orani": 0.0118,
+      "tespit": {
+        "kare_basina_kisi": 22.88,
+        "kare_basina_sinif": {
+          "player": 21.74,
+          "referee": 1.13
+        },
+        "ham_model_sinif_toplam": {
+          "ball": 321,
+          "player": 8826,
+          "referee": 380
+        },
+        "saha_disi_kisi_orani": 0.0104,
+        "kare_basina_saha_disi_kisi": 0.24,
+        "kare_basina_saha_disi_oyuncu": 0.18,
+        "saha_disi_sinif_toplam": {
+          "player": 64,
+          "referee": 21
+        }
+      },
+      "takip": {
+        "benzersiz_id": 27,
+        "dakika_basina_yeni_id": 15.0,
+        "parcalanma_indeksi": 1.18,
+        "ortalama_iz_suresi_sn": 16.94,
+        "medyan_iz_suresi_sn": 19.9,
+        "kisa_iz_orani_1sn_alti": 0.0
+      },
+      "sinif_kararliligi": {
+        "sinif_titreme_orani": 0.0,
+        "karisik_sinifli_iz_orani": 0.0
+      },
+      "takim": {
+        "denge_min_bolu_max": 0.7627,
+        "takim0": 4315,
+        "takim1": 3291,
+        "bilinmeyen_orani": 0.1254,
+        "takim_degisim_orani": 0.0
+      },
+      "top": {
+        "gorunme_orani": 0.84,
+        "coklu_aday_orani": 0.0,
+        "ayak_bolgesinde_orani": 0.1935,
+        "saha_disi_orani": 0.0168,
+        "fiziksel_olmayan_sicrama_orani": 0.2094,
+        "piksel_sicrama_orani": 0.0967
+      },
+      "ornek_kareler": {
+        "kalibrasyon_sicramasi": [
+          215,
+          242,
+          245,
+          246
+        ],
+        "top_ayakta": [
+          347,
+          348,
+          349,
+          350,
+          364,
+          365,
+          366,
+          368,
+          369,
+          398
+        ],
+        "saha_disi_top": [
+          90,
+          100,
+          101,
+          213,
+          251
+        ],
+        "saha_disi_kisi": [
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244
+        ],
+        "top_sicramasi": [
+          7,
+          8,
+          81,
+          91,
+          103,
+          213,
+          214,
+          215,
+          246,
+          255
+        ]
+      },
+      "sure_sn": 51.3,
+      "video_saniyesi_basina_sn": 2.57,
+      "cihaz": "0"
+    },
+    "mac7_beyaz_sari": {
+      "kareler": 400,
+      "fps": 20.0,
+      "kalibre_orani": 0.83,
+      "kalibrasyon_sicrama_orani": 0.0449,
+      "tespit": {
+        "kare_basina_kisi": 21.9,
+        "kare_basina_sinif": {
+          "player": 20.29,
+          "referee": 1.62
+        },
+        "ham_model_sinif_toplam": {
+          "ball": 286,
+          "goalkeeper": 2,
+          "player": 8035,
+          "referee": 1005
+        },
+        "saha_disi_kisi_orani": 0.0599,
+        "kare_basina_saha_disi_kisi": 1.29,
+        "kare_basina_saha_disi_oyuncu": 1.24,
+        "saha_disi_sinif_toplam": {
+          "player": 412,
+          "referee": 17
+        }
+      },
+      "takip": {
+        "benzersiz_id": 28,
+        "dakika_basina_yeni_id": 6.0,
+        "parcalanma_indeksi": 1.28,
+        "ortalama_iz_suresi_sn": 15.64,
+        "medyan_iz_suresi_sn": 19.35,
+        "kisa_iz_orani_1sn_alti": 0.0
+      },
+      "sinif_kararliligi": {
+        "sinif_titreme_orani": 0.0,
+        "karisik_sinifli_iz_orani": 0.0
+      },
+      "takim": {
+        "denge_min_bolu_max": 0.9463,
+        "takim0": 3909,
+        "takim1": 3699,
+        "bilinmeyen_orani": 0.0624,
+        "takim_degisim_orani": 0.0
+      },
+      "top": {
+        "gorunme_orani": 0.795,
+        "coklu_aday_orani": 0.0,
+        "ayak_bolgesinde_orani": 0.022,
+        "saha_disi_orani": 0.12,
+        "fiziksel_olmayan_sicrama_orani": 0.2271,
+        "piksel_sicrama_orani": 0.0481
+      },
+      "ornek_kareler": {
+        "kalibrasyon_sicramasi": [
+          15,
+          45,
+          49,
+          71,
+          133,
+          138,
+          202,
+          256,
+          307,
+          309
+        ],
+        "saha_disi_kisi": [
+          303,
+          314,
+          315,
+          316,
+          378,
+          379,
+          380,
+          382,
+          384,
+          385
+        ],
+        "top_ayakta": [
+          63,
+          64,
+          84,
+          85,
+          150,
+          305,
+          396
+        ],
+        "saha_disi_top": [
+          257,
+          258,
+          259,
+          260,
+          261,
+          289,
+          290,
+          291,
+          292,
+          392
+        ],
+        "top_sicramasi": [
+          14,
+          35,
+          36,
+          37,
+          58,
+          138,
+          293,
+          304,
+          307,
+          309
+        ]
+      },
+      "sure_sn": 53.4,
+      "video_saniyesi_basina_sn": 2.67,
+      "cihaz": "0"
+    },
+    "mac11_dik_aci": {
+      "kareler": 400,
+      "fps": 20.0,
+      "kalibre_orani": 0.8075,
+      "kalibrasyon_sicrama_orani": 0.0565,
+      "tespit": {
+        "kare_basina_kisi": 21.38,
+        "kare_basina_sinif": {
+          "player": 20.86,
+          "referee": 0.53
+        },
+        "ham_model_sinif_toplam": {
+          "ball": 441,
+          "player": 8471,
+          "referee": 256
+        },
+        "saha_disi_kisi_orani": 0.0646,
+        "kare_basina_saha_disi_kisi": 1.37,
+        "kare_basina_saha_disi_oyuncu": 1.1,
+        "saha_disi_sinif_toplam": {
+          "player": 356,
+          "referee": 85
+        }
+      },
+      "takip": {
+        "benzersiz_id": 28,
+        "dakika_basina_yeni_id": 12.0,
+        "parcalanma_indeksi": 1.31,
+        "ortalama_iz_suresi_sn": 15.27,
+        "medyan_iz_suresi_sn": 18.62,
+        "kisa_iz_orani_1sn_alti": 0.0357
+      },
+      "sinif_kararliligi": {
+        "sinif_titreme_orani": 0.0,
+        "karisik_sinifli_iz_orani": 0.0
+      },
+      "takim": {
+        "denge_min_bolu_max": 0.931,
+        "takim0": 3957,
+        "takim1": 3684,
+        "bilinmeyen_orani": 0.0841,
+        "takim_degisim_orani": 0.0
+      },
+      "top": {
+        "gorunme_orani": 0.89,
+        "coklu_aday_orani": 0.0,
+        "ayak_bolgesinde_orani": 0.2275,
+        "saha_disi_orani": 0.1068,
+        "fiziksel_olmayan_sicrama_orani": 0.323,
+        "piksel_sicrama_orani": 0.179
+      },
+      "ornek_kareler": {
+        "kalibrasyon_sicramasi": [
+          17,
+          35,
+          41,
+          111,
+          133,
+          155,
+          172,
+          174,
+          183,
+          208
+        ],
+        "saha_disi_kisi": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          130,
+          131,
+          132,
+          182
+        ],
+        "top_ayakta": [
+          339,
+          340,
+          341,
+          342,
+          343,
+          344,
+          355,
+          378,
+          381,
+          394
+        ],
+        "saha_disi_top": [
+          332,
+          333,
+          336,
+          337,
+          338,
+          339,
+          340,
+          341,
+          342,
+          343
+        ],
+        "top_sicramasi": [
+          17,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          174,
+          183,
+          208
+        ]
+      },
+      "sure_sn": 52.6,
+      "video_saniyesi_basina_sn": 2.63,
+      "cihaz": "0"
+    }
+  },
+  "ortalama": {
+    "tespit.kare_basina_saha_disi_kisi": 1.0075,
+    "tespit.kare_basina_saha_disi_oyuncu": 0.9025,
+    "tespit.kare_basina_sinif.referee": 1.0175,
+    "tespit.saha_disi_kisi_orani": 0.0481,
+    "takip.parcalanma_indeksi": 1.2825,
+    "takip.dakika_basina_yeni_id": 12.0,
+    "takip.ortalama_iz_suresi_sn": 15.625,
+    "sinif_kararliligi.sinif_titreme_orani": 0.0,
+    "sinif_kararliligi.karisik_sinifli_iz_orani": 0.0,
+    "takim.denge_min_bolu_max": 0.8853,
+    "takim.takim_degisim_orani": 0.0,
+    "top.gorunme_orani": 0.845,
+    "top.ayak_bolgesinde_orani": 0.1532,
+    "top.saha_disi_orani": 0.07,
+    "top.fiziksel_olmayan_sicrama_orani": 0.2997,
+    "top.piksel_sicrama_orani": 0.1253,
+    "kalibrasyon_sicrama_orani": 0.0352,
+    "kalibre_orani": 0.8519,
+    "video_saniyesi_basina_sn": 2.995
+  }
+}
